@@ -1,0 +1,24 @@
+# NOTT for Terminal.app
+
+Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Terminal.app.
+
+<!-- screenshot -->
+
+## Install
+
+Double-click `NOTT Nótt.terminal` or `NOTT Dagr.terminal` to open a window with that profile.
+
+## Manual install
+
+1. Open Terminal > Settings > Profiles.
+2. Open the action menu below the profile list and choose Import.
+3. Select `NOTT Nótt.terminal` or `NOTT Dagr.terminal` from this folder and click Open.
+4. Select the imported profile and click Default to use it for new windows.
+
+## Contributing
+
+Issues and pull requests are welcome. The colours come from the palette in [nott-theme/nott](https://github.com/nott-theme/nott), so a colour change starts there.
+
+## License
+
+[MIT](./LICENSE)
